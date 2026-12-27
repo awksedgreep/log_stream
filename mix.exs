@@ -33,7 +33,7 @@ defmodule LogStream.MixProject do
 
   defp package do
     [
-      maintainers: ["Matt Cotner"],
+      maintainers: ["Mark Cotner"],
       licenses: ["MIT"],
       links: %{"GitHub" => "https://github.com/awksedgreep/log_stream"},
       files: ~w(lib .formatter.exs mix.exs README.md LICENSE)
